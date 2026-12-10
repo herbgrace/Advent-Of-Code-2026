@@ -11,5 +11,6 @@ fn solve_day_one() {
 }
 
 fn solve_day_two() {
-    println!("Robot Travel Distance: {:?}", day2::calculate_first().unwrap());
+    println!("Robot Travel Distance: {:?}", day2::calculate_first(None).unwrap());
+    println!("Rearranged Travel Distance: {:?}", day2::calculate_second(None).unwrap());
 }
