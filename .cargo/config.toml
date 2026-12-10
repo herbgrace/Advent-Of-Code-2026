@@ -1,0 +1,2 @@
+[env]
+DATA_DIR = { value = "data", relative = true }
