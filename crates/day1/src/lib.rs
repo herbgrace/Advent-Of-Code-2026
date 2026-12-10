@@ -1,9 +1,9 @@
 use std::{collections::HashMap};
 
 #[allow(dead_code)]
-const INPUT: &str = include_str!(concat!(env!("DATA_DIR"), "/day1/input1"));
+const INPUT: &str = include_str!(concat!(env!("DATA_DIR"), "/day1/input"));
 #[allow(dead_code)]
-const TEST_INPUT: &str = include_str!(concat!(env!("DATA_DIR"), "/day1/test1"));
+const TEST_INPUT: &str = include_str!(concat!(env!("DATA_DIR"), "/day1/test"));
 
 // Unused with new way of getting data from files
 // Since this would require looping through file twice instead of once
